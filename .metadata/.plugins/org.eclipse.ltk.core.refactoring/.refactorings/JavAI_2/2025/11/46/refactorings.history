@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Analisis_Exploratorio.java&apos; to &apos;analisis.Analisis_Exploratorio.java&apos;&#x0D;&#x0A;- Original project: &apos;JavAI_2&apos;&#x0D;&#x0A;- Destination element: &apos;analisis.Analisis_Exploratorio.java&apos;&#x0D;&#x0A;- Original element: &apos;analisis.Analisis_Exploratorio.java&apos;" description="Copy compilation unit" destination="/src&lt;analisis{Analisis_Exploratorio.java" element1="/src&lt;analisis{Analisis_Exploratorio.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1762964795777" units="1" version="1.0"/>
+</session>

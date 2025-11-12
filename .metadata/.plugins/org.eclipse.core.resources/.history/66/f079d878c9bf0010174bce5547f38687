@@ -1,0 +1,10 @@
+package javai_1;
+
+public class JavAI_1 {
+	static int sumarHasta(int n)
+//---Recursividad con Memorizacion---
+	public static void main(String[] args) {
+		System.out.println(sumarHasta(5));
+		
+	}
+}

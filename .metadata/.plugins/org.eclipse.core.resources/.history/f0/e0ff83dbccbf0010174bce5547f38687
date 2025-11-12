@@ -1,0 +1,15 @@
+package javai_1;
+//---Recursividad con Memorizacion---
+public class JavAI_1 {
+	static HashMap<Integer,Integer> memoria=HashMap<Integer, Integer>(,) 
+	static int sumarHasta(int n) {
+		if (n==0) {
+			return 0;
+		}
+		int suma= n+ sumarHasta(-1);
+		return suma;
+	}
+	public static void main(String[] args) {
+		System.out.println(sumarHasta(5));
+	}
+}

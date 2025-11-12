@@ -1,0 +1,22 @@
+package analisis;
+
+import weka.classifiers.lazy.IBk;
+import weka.core.Instances;
+import weka.core.converters.ConverterUtils.DataSource;
+
+public class Analisis_Exploratorio2 {
+	public static void main(String[] args) {
+		try {
+			Instances iris= DataSource.read("iris.arff"); //carga del dataset
+			int nInstances= iris.numInstances(); //cantidad de columnas
+			int nAttributes= iris.numAttributes(); //cantidad de filas
+			iris.setClassIndex(nAttributes-1);
+			
+			IBk model=new IBk(); //Definimos nuestro modelo (K VECINOS)
+			model.setKNN(3);
+			model.buildClassifier(iris);
+		} catch (Exception e) {
+			// TODO: handle exception
+		}
+	}
+}
